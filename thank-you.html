@@ -12,12 +12,14 @@
     }
 
     :root {
-      --primary-dark: #050505;
-      --red: #b80000;
-      --soft-bg: #f4f4f4;
-      --text-main: #1f1f1f;
-      --text-muted: #5f5f5f;
-      --border: #dddddd;
+      --primary-navy: #001a3d;
+      --navy-dark: #001129;
+      --teal: #009c95;
+      --soft-bg: #f4f7f9;
+      --soft-teal: #eef8f7;
+      --text-main: #1b2430;
+      --text-muted: #526071;
+      --border: #d8e2e8;
     }
 
     body {
@@ -30,12 +32,12 @@
 
     header {
       background:
-        linear-gradient(rgba(5, 5, 5, 0.94), rgba(17, 17, 17, 0.96)),
-        radial-gradient(circle at top left, rgba(184, 0, 0, 0.28), transparent 35%),
-        var(--primary-dark);
+        linear-gradient(rgba(0, 26, 61, 0.94), rgba(0, 17, 41, 0.96)),
+        radial-gradient(circle at top left, rgba(0, 156, 149, 0.28), transparent 35%),
+        var(--primary-navy);
       color: #ffffff;
       padding: 26px 20px;
-      border-bottom: 4px solid var(--red);
+      border-bottom: 4px solid var(--teal);
     }
 
     .header-inner {
@@ -77,15 +79,16 @@
 
     .brand-subtitle {
       margin: 6px 0 0;
-      color: #f0f0f0;
+      color: #7ee3de;
       font-size: 14px;
-      letter-spacing: 0.5px;
+      font-style: italic;
+      letter-spacing: 0.6px;
     }
 
     .header-contact {
       text-align: right;
       font-size: 14px;
-      color: #f4f4f4;
+      color: #e6eef4;
       line-height: 1.6;
     }
 
@@ -100,9 +103,9 @@
       text-align: center;
       padding: 45px 30px;
       border-radius: 16px;
-      box-shadow: 0 10px 28px rgba(5, 5, 5, 0.12);
+      box-shadow: 0 10px 28px rgba(0, 26, 61, 0.10);
       border: 1px solid var(--border);
-      border-top: 6px solid var(--red);
+      border-top: 6px solid var(--teal);
     }
 
     .thank-you-logo {
@@ -118,7 +121,7 @@
       width: 76px;
       height: 76px;
       border-radius: 50%;
-      background: var(--primary-dark);
+      background: var(--primary-navy);
       color: #ffffff;
       display: flex;
       align-items: center;
@@ -126,13 +129,13 @@
       margin: 0 auto 22px;
       font-size: 38px;
       font-weight: bold;
-      border: 3px solid var(--red);
+      border: 3px solid var(--teal);
     }
 
     h1 {
       font-size: 34px;
       margin-bottom: 14px;
-      color: var(--primary-dark);
+      color: var(--primary-navy);
     }
 
     p {
@@ -144,14 +147,14 @@
     }
 
     .section {
-      background: #fff5f5;
+      background: var(--soft-teal);
       border: 1px solid var(--border);
-      border-left: 5px solid var(--red);
+      border-left: 5px solid var(--teal);
       padding: 18px;
       border-radius: 10px;
       margin: 24px auto 0;
       max-width: 760px;
-      color: #3f1f1f;
+      color: var(--text-main);
       line-height: 1.7;
       font-size: 15px;
       text-align: left;
@@ -159,7 +162,7 @@
 
     .section h3 {
       margin-top: 0;
-      color: var(--primary-dark);
+      color: var(--primary-navy);
     }
 
     ul {
@@ -168,21 +171,21 @@
     }
 
     li::marker {
-      color: var(--red);
+      color: var(--teal);
     }
 
     footer {
-      background: var(--primary-dark);
+      background: var(--primary-navy);
       color: #ffffff;
       text-align: center;
       padding: 25px 20px;
       font-size: 14px;
-      border-top: 4px solid var(--red);
+      border-top: 4px solid var(--teal);
     }
 
     footer p {
       margin: 6px 0;
-      color: #eeeeee;
+      color: #e6eef4;
       font-size: 14px;
     }
 
@@ -227,12 +230,12 @@
 
         <div>
           <h2 class="brand-title">Arch Concepts LLC</h2>
-          <p class="brand-subtitle">Digital Marketing • Strategy • Growth</p>
+          <p class="brand-subtitle">Movement, Elevated.</p>
         </div>
       </div>
 
       <div class="header-contact">
-        <div> info@arch-conceptsllc.com</div>
+        <div>info@arch-conceptsllc.com</div>
         <div>700 E. Birch St, Unit 501, Brea, CA 92822</div>
       </div>
     </div>
@@ -250,7 +253,7 @@
 
       <div class="section">
         <p>
-          Our hiring team will carefully review your interview and assess your qualifications for the Data Entry Specialist position.
+          Our hiring team at <strong>Arch Concepts LLC</strong> will carefully review your interview and assess your qualifications for the Data Entry Specialist position.
         </p>
 
         <p>
@@ -261,7 +264,7 @@
       <div class="section">
         <h3>What Happens Next</h3>
         <ul>
-          <li>Your responses will be reviewed by our HR team.</li>
+          <li>Your responses will be reviewed by the Arch Concepts LLC HR team.</li>
           <li>Qualified candidates will be contacted via email or phone.</li>
           <li>Further instructions or an official offer will be provided if selected.</li>
         </ul>
@@ -279,7 +282,7 @@
   <footer>
     <p><strong>Arch Concepts LLC</strong></p>
     <p>700 E. Birch St, Unit 501, Brea, CA 92822</p>
-    <p> info@arch-conceptsllc.com • www.arch-conceptsllc.com/</p>
+    <p>info@arch-conceptsllc.com • www.arch-conceptsllc.com</p>
     <p>© 2026 Arch Concepts LLC. All rights reserved.</p>
   </footer>
 
