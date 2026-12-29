@@ -12,14 +12,16 @@
     }
 
     :root {
-      --primary-dark: #050505;
-      --black: #000000;
-      --red: #b80000;
-      --soft-bg: #f4f4f4;
+      --primary-navy: #001a3d;
+      --navy-dark: #001129;
+      --teal: #009c95;
+      --teal-dark: #007d77;
+      --soft-bg: #f4f7f9;
+      --soft-teal: #eef8f7;
       --card-bg: #ffffff;
-      --text-main: #1f1f1f;
-      --text-muted: #5f5f5f;
-      --border: #dddddd;
+      --text-main: #1b2430;
+      --text-muted: #526071;
+      --border: #d8e2e8;
     }
 
     body {
@@ -33,9 +35,9 @@
     .password-screen {
       min-height: 100vh;
       background:
-        linear-gradient(rgba(5, 5, 5, 0.94), rgba(17, 17, 17, 0.96)),
-        radial-gradient(circle at top left, rgba(184, 0, 0, 0.28), transparent 35%),
-        #050505;
+        linear-gradient(rgba(0, 26, 61, 0.94), rgba(0, 17, 41, 0.97)),
+        radial-gradient(circle at top left, rgba(0, 156, 149, 0.30), transparent 38%),
+        var(--navy-dark);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -49,24 +51,24 @@
       padding: 35px;
       border-radius: 16px;
       text-align: center;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-      border-top: 6px solid #b80000;
+      box-shadow: 0 12px 32px rgba(0, 26, 61, 0.28);
+      border-top: 6px solid var(--teal);
     }
 
     .password-box img {
-      width: 220px;
+      width: 240px;
       max-width: 100%;
       margin-bottom: 18px;
     }
 
     .password-box h1 {
       margin: 10px 0;
-      color: #050505;
+      color: var(--primary-navy);
       font-size: 28px;
     }
 
     .password-box p {
-      color: #5f5f5f;
+      color: var(--text-muted);
       font-size: 15px;
       line-height: 1.7;
     }
@@ -75,7 +77,7 @@
       margin-top: 18px;
       width: 100%;
       padding: 14px;
-      border: 1px solid #cccccc;
+      border: 1px solid #c5d1da;
       border-radius: 9px;
       font-size: 16px;
       text-align: center;
@@ -99,12 +101,12 @@
 
     header {
       background:
-        linear-gradient(rgba(5, 5, 5, 0.94), rgba(17, 17, 17, 0.96)),
-        radial-gradient(circle at top left, rgba(184, 0, 0, 0.28), transparent 35%),
-        var(--primary-dark);
+        linear-gradient(rgba(0, 26, 61, 0.94), rgba(0, 17, 41, 0.96)),
+        radial-gradient(circle at top left, rgba(0, 156, 149, 0.28), transparent 35%),
+        var(--primary-navy);
       color: #ffffff;
       padding: 26px 20px;
-      border-bottom: 4px solid var(--red);
+      border-bottom: 4px solid var(--teal);
     }
 
     .header-inner {
@@ -146,23 +148,24 @@
 
     .brand-subtitle {
       margin: 6px 0 0;
-      color: #f0f0f0;
+      color: #7ee3de;
       font-size: 14px;
-      letter-spacing: 0.5px;
+      font-style: italic;
+      letter-spacing: 0.6px;
     }
 
     .header-contact {
       text-align: right;
       font-size: 14px;
-      color: #f4f4f4;
+      color: #e6eef4;
       line-height: 1.6;
     }
 
     .hero {
       background:
-        linear-gradient(rgba(17, 17, 17, 0.88), rgba(5, 5, 5, 0.94)),
-        radial-gradient(circle at center, rgba(184, 0, 0, 0.2), transparent 45%),
-        var(--black);
+        linear-gradient(rgba(0, 26, 61, 0.90), rgba(0, 17, 41, 0.95)),
+        radial-gradient(circle at center, rgba(0, 156, 149, 0.22), transparent 50%),
+        var(--navy-dark);
       color: white;
       padding: 58px 20px;
       text-align: center;
@@ -175,7 +178,7 @@
 
     .eyebrow {
       display: inline-block;
-      color: #ffcccc;
+      color: #7ee3de;
       text-transform: uppercase;
       font-size: 13px;
       font-weight: bold;
@@ -192,7 +195,7 @@
     .hero p {
       max-width: 780px;
       margin: 0 auto;
-      color: #eeeeee;
+      color: #e6eef4;
       font-size: 17px;
       line-height: 1.7;
     }
@@ -204,7 +207,7 @@
     .badge {
       display: inline-block;
       background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(184, 0, 0, 0.75);
+      border: 1px solid rgba(0, 156, 149, 0.85);
       color: #ffffff;
       padding: 9px 14px;
       margin: 5px;
@@ -224,20 +227,20 @@
       padding: 28px;
       margin-bottom: 22px;
       border-radius: 14px;
-      box-shadow: 0 8px 24px rgba(5, 5, 5, 0.08);
+      box-shadow: 0 8px 24px rgba(0, 26, 61, 0.06);
       border: 1px solid var(--border);
     }
 
     .section h2 {
       margin-top: 0;
-      color: var(--primary-dark);
+      color: var(--primary-navy);
       font-size: 24px;
-      border-left: 5px solid var(--red);
+      border-left: 5px solid var(--teal);
       padding-left: 12px;
     }
 
     .section h3 {
-      color: var(--primary-dark);
+      color: var(--primary-navy);
       margin-top: 24px;
     }
 
@@ -252,7 +255,7 @@
     }
 
     li::marker {
-      color: var(--red);
+      color: var(--teal);
     }
 
     form {
@@ -265,14 +268,14 @@
       font-size: 14px;
       margin-bottom: 6px;
       display: block;
-      color: var(--primary-dark);
+      color: var(--primary-navy);
     }
 
     input,
     textarea {
       width: 100%;
       padding: 13px;
-      border: 1px solid #cccccc;
+      border: 1px solid #c5d1da;
       border-radius: 9px;
       font-size: 15px;
       background: #ffffff;
@@ -283,8 +286,8 @@
 
     input:focus,
     textarea:focus {
-      border-color: var(--red);
-      box-shadow: 0 0 0 3px rgba(184, 0, 0, 0.15);
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(0, 156, 149, 0.18);
     }
 
     textarea {
@@ -299,9 +302,9 @@
     }
 
     .question-box {
-      background: #fbfbfb;
+      background: #f9fbfc;
       border: 1px solid var(--border);
-      border-left: 5px solid var(--red);
+      border-left: 5px solid var(--teal);
       padding: 18px;
       border-radius: 10px;
       margin-top: 12px;
@@ -319,7 +322,7 @@
       align-items: flex-start;
       font-size: 14px;
       line-height: 1.6;
-      background: #fbfbfb;
+      background: #f9fbfc;
       padding: 16px;
       border-radius: 10px;
       border: 1px solid var(--border);
@@ -328,6 +331,7 @@
     .checkbox-area input {
       width: auto;
       margin-top: 4px;
+      accent-color: var(--teal);
     }
 
     .button-row {
@@ -338,21 +342,21 @@
     }
 
     button {
-      background: linear-gradient(135deg, var(--primary-dark), #2a2a2a);
+      background: linear-gradient(135deg, var(--primary-navy), #0b2d5c);
       color: white;
       border: none;
-      padding: 15px 20px;
+      padding: 15px 22px;
       border-radius: 9px;
       font-size: 16px;
       font-weight: bold;
       cursor: pointer;
-      border-bottom: 4px solid var(--red);
+      border-bottom: 4px solid var(--teal);
       transition: 0.2s ease;
     }
 
     button:hover {
       transform: translateY(-1px);
-      background: linear-gradient(135deg, #000000, #1a1a1a);
+      background: linear-gradient(135deg, var(--navy-dark), var(--primary-navy));
     }
 
     button:disabled {
@@ -362,31 +366,36 @@
     }
 
     .reset-btn {
-      background: linear-gradient(135deg, #6b6b6b, #2f2f2f);
+      background: linear-gradient(135deg, #5d6b78, #3d4852);
+      border-bottom: 4px solid #8c9ba8;
+    }
+
+    .reset-btn:hover {
+      background: linear-gradient(135deg, #4a5661, #2e373f);
     }
 
     .submission-message {
       display: none;
-      background: #fff5f5;
-      border-left: 5px solid var(--red);
+      background: var(--soft-teal);
+      border-left: 5px solid var(--teal);
       padding: 14px;
       border-radius: 8px;
-      color: #3f1f1f;
+      color: var(--primary-navy);
       font-weight: bold;
     }
 
     footer {
-      background: var(--primary-dark);
+      background: var(--primary-navy);
       color: #ffffff;
       text-align: center;
       padding: 25px 20px;
       font-size: 14px;
-      border-top: 4px solid var(--red);
+      border-top: 4px solid var(--teal);
     }
 
     footer p {
       margin: 6px 0;
-      color: #eeeeee;
+      color: #e6eef4;
     }
 
     footer strong {
@@ -472,12 +481,12 @@
 
           <div>
             <h1 class="brand-title">Arch Concepts LLC</h1>
-            <p class="brand-subtitle">Digital Marketing • Strategy • Growth</p>
+            <p class="brand-subtitle">Movement, Elevated.</p>
           </div>
         </div>
 
         <div class="header-contact">
-          <div> info@arch-conceptsllc.com</div>
+          <div>info@arch-conceptsllc.com</div>
           <div>700 E. Birch St, Unit 501, Brea, CA 92822</div>
         </div>
       </div>
@@ -691,7 +700,7 @@
     <footer>
       <p><strong>Arch Concepts LLC</strong></p>
       <p>700 E. Birch St, Unit 501, Brea, CA 92822</p>
-      <p> info@arch-conceptsllc.com • www.arch-conceptsllc.com</p>
+      <p>info@arch-conceptsllc.com • www.arch-conceptsllc.com</p>
       <p>© 2026 Arch Concepts LLC. All rights reserved.</p>
     </footer>
 
